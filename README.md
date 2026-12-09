@@ -34,3 +34,4 @@ Description: Breast cancer type 1 susceptibility protein
 
 Muyiira Allan
 Kyambogo University
+BSc.Science Technology Biology(Yr 1)
