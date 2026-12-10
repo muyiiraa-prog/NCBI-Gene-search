@@ -12,7 +12,7 @@ This project uses Python and Biopython to search the NCBI database and retrieve 
 - Retrieve Gene IDs
 - Display gene descriptions
 - Access NCBI databases
-
+  Gene Annotation
 ## Technologies
 
 - Python
